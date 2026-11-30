@@ -20,12 +20,5 @@
         "symfony/filesystem": "^5.4 || ^6.0 || ^7.0",
         "symfony/http-kernel": "^5.4",
         "tecnickcom/tcpdf": "^6.2.22"
-    },
-    "require-dev": {
-        "contao/manager-plugin": "^2.0",
-        "terminal42/contao-build-tools": "dev-main"
-    },
-    "conflict": {
-        "contao/manager-plugin": "<2.0 || >=3.0"
     }
 }

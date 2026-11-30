@@ -1,11 +1,13 @@
 de:
     title: Stripe Zahlungen für Isotope eCommerce
     description: >
-        Unternehmen jeder Größe – von Startups bis hin zu großen Konzernen – setzen auf die Software und APIs
-        von Stripe, um Zahlungen anzunehmen, Auszahlungen zu senden und ihre Geschäftsabläufe online zu verwalten.
-    keywords:
-        - isotope
-        - shop
-        - payment
-        - stripe
-    homepage: https://www.isotopeecommerce.org/de/marktplatz.html
+        Stripe Zahlungen ergänzt Isotope eCommerce 3 um die Zahlungsart Stripe. Deine Kundschaft bezahlt auf der von
+        Stripe bereitgestellten Checkout-Seite und kann dort aus den verfügbaren Zahlungsmitteln wählen, etwa Kredit-
+        und Debitkarten, Apple Pay oder Klarna. Du kannst Stripe die passenden Zahlungsmittel automatisch anzeigen lassen
+        oder in Isotope festlegen, welche du anbieten möchtest.
+
+        Bei unterstützten Zahlungsmitteln kannst du Zahlungen sofort einziehen oder sie zunächst autorisieren und später
+        einziehen. Stripe-Webhooks aktualisieren den Zahlungsstatus in Isotope auch dann, wenn deine Kundschaft nach
+        dem Bezahlen nicht in den Shop zurückkehrt. Du kannst auch Zahlungsmittel anbieten, bei denen die Bestätigung
+        erst später erfolgt, etwa die SEPA-Lastschrift.
+    homepage: https://extensions.terminal42.ch/p/isotope-stripe

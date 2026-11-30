@@ -1,13 +1,6 @@
 de:
     title: PostFinance Zahlungen für Isotope eCommerce
     description: >
-        Mit den E-Payment-Lösungen von PostFinance können Sie als Onlineshop-Betreiberin
-        oder ‑Betreiber alle gängigen Zahlungsarten verarbeiten.
-    keywords:
-        - isotope
-        - shop
-        - payment
-        - postfinance
-        - checkout
-        - switzerland
-    homepage: https://www.isotopeecommerce.org/de/marktplatz.html
+        Diese Erweiterung fügt eine Zahlungsmethode für Postfinance Checkout zu deinem Isotope eCommerce Shop hinzu.
+        Es wird sowohl «Checkout Flex» als auch das «Checkout All-in-One» Preismodell unterstützt.
+    homepage: https://extensions.terminal42.ch/p/payment-pfc

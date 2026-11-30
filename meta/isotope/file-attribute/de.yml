@@ -1,0 +1,13 @@
+de:
+    title: Datei-Attribut für Isotope eCommerce
+    description: >
+        Fügen Sie Ihren Produkten in Isotope 3 Handbücher, Datenblätter, Bilder und andere Medien direkt aus der
+        Contao-Dateiverwaltung hinzu. Mit dem Attribut Dateien und Ordner können Sie pro Produkt eine oder mehrere
+        Dateien oder Ordner auswählen. Sie können die Auswahl auf ein bestimmtes Verzeichnis oder bestimmte Dateitypen
+        beschränken und festlegen, wie sie im Backend dargestellt wird, etwa mit Vorschaubildern oder als Liste der Dateien
+        in den ausgewählten Ordnern.
+
+        Die Erweiterung ersetzt die in Isotope 2 integrierten Produktattribute Dateibaum, Downloads und Medienverwaltung.
+        Beim Upgrade auf Isotope 3 wandelt die Datenbankmigration der Erweiterung bestehende Attribute dieser Typen in
+        das neue Attribut Dateien und Ordner um.
+    homepage: https://extensions.terminal42.ch/p/isotope-file-attribute
