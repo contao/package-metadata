@@ -68,6 +68,7 @@ etc
 eventlist
 exposés
 extensibility
+exension
 favicons
 Filemanager
 filesystem
@@ -231,6 +232,7 @@ Visually
 Watchlist
 watchlist
 webfonts
+webhooks
 with
 youtube
 YouTube

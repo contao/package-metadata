@@ -101,6 +101,7 @@ Benutzerrechte
 Berechnungsarten
 Bestätigungscodes
 Bestätigungsmails
+Bestellabläufe
 Besuchererweiterung
 Betreiberseiten
 Bewertungsarchive
@@ -208,7 +209,9 @@ Dateiauswahl
 Dateibaum
 Dateireferenzen
 Dateityp
+Dateitypen
 Dateiverwaltung
+Datenbankmigration
 Datenbanksicherung
 Datenbanktabelle
 Datenbehälter
@@ -576,6 +579,7 @@ MATE
 Materialize
 Matrixfragen
 Mausrad
+Medienverwaltung
 Mega
 Megamenu
 Mehrfachauswahl
@@ -656,6 +660,7 @@ On
 One
 Onepage
 Onlineshop
+Onlineshops
 Onpage
 Open
 OpenAI
@@ -714,6 +719,7 @@ Preview
 Privacy
 Product
 production
+Produktattribute
 Produktdaten
 Produktdetails
 Produkteigenschaften
@@ -1015,6 +1021,7 @@ Verkaufsobjekte
 verkaufsstarker
 Vermietungsabteilung
 vermietungsoptimierte
+Versandkonfiguration
 Versandmodul
 Versandmoduls
 Verschlüsselungsklasse
@@ -1035,6 +1042,7 @@ Volltextsuche
 Vorjahressieger
 Vorlagedatei
 Vorschaubild
+Vorschaubildern
 Vorschauleiste
 Wallets
 Warenkorbfunktionen
@@ -1068,8 +1076,10 @@ Währungsfeld
 yes
 youtube
 YouTube
+Zahlungs
 Zahlungsart
 Zahlungsarten
+Zahlungsmethode
 Zahlungsmethoden
 Zahlungsmodul
 Zahlungsmoduls

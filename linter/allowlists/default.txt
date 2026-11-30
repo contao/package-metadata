@@ -421,7 +421,7 @@ png
 Podcasts
 Poedit
 POIs
-Postfinance
+PostFinance
 Preload
 preload
 Prix
