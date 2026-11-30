@@ -223,6 +223,7 @@ Datenvervollständigung
 DC
 dc
 de
+Debitkarten
 Debug
 Delete
 Detailansicht
@@ -707,6 +708,7 @@ Positionsverfolgung
 Posts
 pre
 Preisdetails
+Preismodell
 Preistabelle
 Preview
 Privacy
@@ -1039,6 +1041,7 @@ Warenkorbfunktionen
 Warenkorbregeln
 Webanwendungen
 Webentwicklung
+Webhooks
 Webseite
 Webseitenbesucher
 Webseitenstatistiken
@@ -1065,10 +1068,12 @@ Währungsfeld
 yes
 youtube
 YouTube
+Zahlungsart
 Zahlungsarten
 Zahlungsmethoden
 Zahlungsmodul
 Zahlungsmoduls
+Zahlungsstatus
 zeitintensiven
 zeitintensiver
 Zeitstrahl

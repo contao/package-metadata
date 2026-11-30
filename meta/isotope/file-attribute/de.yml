@@ -10,4 +10,3 @@ de:
         Die Erweiterung ersetzt die in Isotope 2 integrierten Produktattribute Dateibaum, Downloads und Medienverwaltung.
         Beim Upgrade auf Isotope 3 wandelt die Datenbankmigration der Erweiterung bestehende Attribute dieser Typen in
         das neue Attribut Dateien und Ordner um.
-    homepage: https://extensions.terminal42.ch/p/isotope-file-attribute

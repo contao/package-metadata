@@ -3,4 +3,3 @@ en:
     description: >
         This exension adds a payment method for Postfinance Checkout to your Isotope eCommerce shop.
         Both the «Checkout Flex» and «Checkout All-in-One» price models are supported.
-    homepage: https://extensions.terminal42.ch/p/payment-pfc

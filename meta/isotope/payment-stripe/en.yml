@@ -8,4 +8,3 @@ en:
         For supported payment methods, you can collect payment immediately or authorize it for later capture. Stripe
         webhooks update the payment status in Isotope even if the customer doesn’t return to your shop. You can also
         accept payment methods that take longer to confirm, such as SEPA Direct Debit.
-    homepage: https://extensions.terminal42.ch/p/isotope-stripe

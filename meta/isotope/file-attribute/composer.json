@@ -3,6 +3,7 @@
     "type": "contao-bundle",
     "description": "File attribute extension for Isotope eCommerce",
     "keywords": ["contao", "isotope", "attribute", "file"],
+    "homepage": "https://extensions.terminal42.ch/p/isotope-file-attribute",
     "license": "proprietary",
     "authors": [
         {

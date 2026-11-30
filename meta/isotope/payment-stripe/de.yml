@@ -10,4 +10,3 @@ de:
         einziehen. Stripe-Webhooks aktualisieren den Zahlungsstatus in Isotope auch dann, wenn deine Kundschaft nach
         dem Bezahlen nicht in den Shop zurückkehrt. Du kannst auch Zahlungsmittel anbieten, bei denen die Bestätigung
         erst später erfolgt, etwa die SEPA-Lastschrift.
-    homepage: https://extensions.terminal42.ch/p/isotope-stripe

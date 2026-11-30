@@ -365,6 +365,7 @@ Newsletter2Go
 Newslist
 newsticker
 Newsticker
+Nexi
 Nominatim
 nuLiga
 OAuth
@@ -420,7 +421,7 @@ png
 Podcasts
 Poedit
 POIs
-PostFinance
+Postfinance
 Preload
 preload
 Prix
@@ -467,6 +468,7 @@ Selling
 send
 SEO
 SERP
+SEPA
 serverabhängig
 Sharepoint
 Shariff

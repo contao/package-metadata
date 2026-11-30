@@ -9,4 +9,3 @@ en:
         File Attribute replaces the built-in File tree, Downloads, and Media management product attributes from Isotope 2.
         When you upgrade to Isotope 3, the extension’s database migration converts existing attributes of these types to
         the new Files and folders attribute.
-    homepage: https://extensions.terminal42.ch/p/isotope-file-attribute

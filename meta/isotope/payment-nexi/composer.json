@@ -2,6 +2,7 @@
     "name": "isotope/payment-nexi",
     "description": "Nexi implementation for Isotope eCommerce",
     "keywords": ["isotope", "payment", "nexi", "checkout"],
+    "homepage": "https://extensions.terminal42.ch/p/isotope-nexi",
     "type": "contao-bundle",
     "license": "proprietary",
     "authors": [
