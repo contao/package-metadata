@@ -1,0 +1,23 @@
+de:
+    title: Abteilungen für Mitglieder und Formulare
+    description: >
+        Lege Abteilungen an und ordne ihnen Mitglieder zu. Ein Mitglied kann mehreren Abteilungen angehören,
+        die Leitung (ein oder mehrere Mitglieder) wird direkt an der Abteilung festgelegt, eine allgemeine
+        E-Mail-Adresse ist optional.
+        Ein neues Formularfeld „Abteilung“ im Formulargenerator schickt die Nachricht zusätzlich an die Leitung
+        oder die Adresse der Abteilung: entweder nach Auswahl durch Besucher oder automatisch an die Abteilung
+        des angemeldeten Mitglieds. Die E-Mail-Adressen gelangen nie ins Frontend.
+        Benötigt Contao 5.7.
+    keywords:
+        - abteilungen
+        - mitglieder
+        - formular
+        - formulargenerator
+        - empfänger
+        - e-mail
+        - verein
+    homepage: https://www.bbsmedien.de
+    support:
+        issues: https://github.com/derkosmonaut/departments_contao/issues
+        source: https://github.com/derkosmonaut/departments_contao
+        docs: https://github.com/derkosmonaut/departments_contao#readme

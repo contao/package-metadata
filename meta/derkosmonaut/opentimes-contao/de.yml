@@ -1,12 +1,24 @@
 de:
-    title: Öffnungszeiten für mehrere Orte
+    title: Öffnungszeiten
     description: >
-      Verwaltet die Öffnungszeiten mehrerer Orte: regelmäßige Zeiten, Zeiten für
-      einzelne Jahreszeiten, Ausnahmen, Feiertage und spontane Schließungen. Zeigt
-      auf der Webseite an, ob gerade geöffnet ist, und gibt strukturierte Daten
-      für Suchmaschinen aus.
+        Pflege die Öffnungszeiten für beliebig viele Orte an einer Stelle: Standardzeiten im Wochenraster,
+        Saisonzeiten mit Priorität, Ausnahmen für einzelne Tage (z. B. Feiertage) und spontane Schließungen
+        mit Hinweistext. Gesetzliche Feiertage je Bundesland und Zeiten über Mitternacht werden ebenfalls berücksichtigt.
+        Die Ausgabe erfolgt über ein Inhaltselement oder ein Frontend-Modul in den Darstellungen „Voll“,
+        „Kompakt“ und „Übersicht“, optional mit strukturierten Daten nach schema.org.
+        Eine Vorschau im Backend zeigt den aktuellen Status und die nächsten Tage.
+        Benötigt Contao 5.7 und PHP 8.5.
     keywords:
-        - contao
         - öffnungszeiten
+        - geschlossen
         - feiertage
+        - saison
+        - ausnahmen
+        - schließung
+        - standort
         - schema.org
+    homepage: https://www.bbsmedien.de
+    support:
+        issues: https://github.com/derkosmonaut/opentimes_contao/issues
+        source: https://github.com/derkosmonaut/opentimes_contao
+        docs: https://github.com/derkosmonaut/opentimes_contao#readme

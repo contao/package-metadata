@@ -1,0 +1,22 @@
+en:
+    title: KERN UX design system
+    description: >
+        Integrates the German KERN design system (kern-ux-plain, designsystem.gov.de) into Contao: the extension
+        ships the KERN stylesheets, switches the page structure to KERN and adapts the templates for content
+        elements, forms and navigation. Alert and button variants can be chosen directly on the content element.
+        A one-click setup creates a theme, page layout, modules and a page tree with templates, including an
+        accessibility statement with a form to report barriers.
+        Installable via the Contao Manager, no SSH required. Requires Contao 5.7.
+    keywords:
+        - kern
+        - kern ux
+        - design system
+        - accessibility
+        - theme
+        - public sector
+        - government
+    homepage: https://www.bbsmedien.de
+    support:
+        issues: https://github.com/derkosmonaut/kern_contao/issues
+        source: https://github.com/derkosmonaut/kern_contao
+        docs: https://github.com/derkosmonaut/kern_contao#readme
