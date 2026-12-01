@@ -791,6 +791,7 @@ PayWalls
 pflegbares
 Picker
 Pixelschubser
+plain
 Playlist
 Plenta
 Plugin
@@ -904,6 +905,7 @@ Schaltfläche
 Schaltflächen
 Schaufensterlisten
 Scheduler
+schema
 Schieberegler
 Schiebereglers
 Schlagwortwolke
@@ -1229,6 +1231,7 @@ Zahlungsarten
 Zahlungsmethoden
 Zahlungsmodul
 Zahlungsmoduls
+Zeitfenstern
 zeitintensiven
 zeitintensiver
 Zeitstrahl
