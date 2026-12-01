@@ -17,8 +17,8 @@ de:
         - öffnungszeiten
         - bildschirm
         - kasse
+    homepage: https://www.bbsmedien.de
     support:
-        homepage: https://www.bbsmedien.de
         issues: https://github.com/derkosmonaut/nightmode_contao/issues
         source: https://github.com/derkosmonaut/nightmode_contao
         docs: https://github.com/derkosmonaut/nightmode_contao#readme

@@ -16,8 +16,8 @@ de:
         - empfänger
         - e-mail
         - verein
+    homepage: https://www.bbsmedien.de
     support:
-        homepage: https://www.bbsmedien.de
         issues: https://github.com/derkosmonaut/departments_contao/issues
         source: https://github.com/derkosmonaut/departments_contao
         docs: https://github.com/derkosmonaut/departments_contao#readme

@@ -18,8 +18,8 @@ en:
         - audio guide
         - info screen
         - schema.org
+    homepage: https://www.bbsmedien.de
     support:
-        homepage: https://www.bbsmedien.de
         issues: https://github.com/derkosmonaut/tourtimes_contao/issues
         source: https://github.com/derkosmonaut/tourtimes_contao
         docs: https://github.com/derkosmonaut/tourtimes_contao#readme
