@@ -1,0 +1,16 @@
+en:
+    title: EasyWeek Booking
+    description: >
+        Online appointment booking for Contao with EasyWeek. Clients pick a service, a specialist and a free time and book without leaving your website.
+
+        A floating Book now button in the corner of every page, a content element with the booking form inside a page, a full booking page and links that open the booking form. Every website root has its own booking link, so each site of a multi-domain installation can use its own. Content Security Policy support, English and German.
+
+        Online booking is part of every EasyWeek plan, the free one included.
+    keywords:
+        - booking
+        - appointments
+        - online booking
+        - appointment scheduling
+        - booking widget
+        - calendar
+        - salon

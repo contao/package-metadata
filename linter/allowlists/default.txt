@@ -154,6 +154,8 @@ DCA's
 DDA
 DeepL
 DelayStamp
+derkosmonaut
+designsystem
 Deutsche
 DeWIS
 DHL
@@ -175,6 +177,7 @@ DWZ
 EAA
 easyRechtssicher
 EasyRechtssicher
+EasyWeek
 eCommerce
 Edition
 EFG
@@ -255,6 +258,7 @@ Go
 google
 Google
 googlemaps
+gov
 GPT
 GPX
 Grand
@@ -326,6 +330,8 @@ js
 JSON
 JWT
 Ken
+KERN
+kern
 Kindelemente
 KIWI
 Klarna
@@ -439,6 +445,7 @@ OpenImmo
 OpenLayers
 OpenStreetMap
 OpenStreetMaps
+opentimes
 Optimization
 Opus
 org
@@ -657,6 +664,7 @@ UserGuide
 UUID
 UUIDs
 UX
+ux
 Valhalla
 var
 Veello
