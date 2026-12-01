@@ -177,6 +177,7 @@ DWZ
 EAA
 easyRechtssicher
 EasyRechtssicher
+EasyWeek
 eCommerce
 Edition
 EFG
