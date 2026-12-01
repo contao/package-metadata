@@ -18,6 +18,7 @@ en:
         - location
         - schema.org
     support:
+        homepage: https://www.bbsmedien.de
         issues: https://github.com/derkosmonaut/opentimes_contao/issues
         source: https://github.com/derkosmonaut/opentimes_contao
         docs: https://github.com/derkosmonaut/opentimes_contao#readme

@@ -19,6 +19,7 @@ de:
         - infoscreen
         - schema.org
     support:
+        homepage: https://www.bbsmedien.de
         issues: https://github.com/derkosmonaut/tourtimes_contao/issues
         source: https://github.com/derkosmonaut/tourtimes_contao
         docs: https://github.com/derkosmonaut/tourtimes_contao#readme

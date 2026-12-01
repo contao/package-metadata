@@ -17,6 +17,7 @@ de:
         - e-mail
         - verein
     support:
+        homepage: https://www.bbsmedien.de
         issues: https://github.com/derkosmonaut/departments_contao/issues
         source: https://github.com/derkosmonaut/departments_contao
         docs: https://github.com/derkosmonaut/departments_contao#readme

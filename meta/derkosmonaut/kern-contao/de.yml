@@ -17,6 +17,7 @@ de:
         - kommune
         - behörde
     support:
+        homepage: https://www.bbsmedien.de
         issues: https://github.com/derkosmonaut/kern_contao/issues
         source: https://github.com/derkosmonaut/kern_contao
         docs: https://github.com/derkosmonaut/kern_contao#readme
