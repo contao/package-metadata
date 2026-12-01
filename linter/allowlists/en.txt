@@ -91,7 +91,9 @@ Github
 Groups
 HeaderFooterCode
 helpdesk
+hostings
 hotspot
+hotspots
 hovercard
 http
 IconInsertTags
@@ -125,6 +127,7 @@ Mega
 Megamenu
 Merger
 Meta
+Modularis
 MonitoringClientSensorGoogleMaps
 MonitoringScanClientWorkerUpdateGooglemapsInstalles
 mouseover
@@ -169,6 +172,7 @@ rel
 resources
 Responsive
 Rewrite
+saliency
 scalable
 Scheduler
 SCR
@@ -194,6 +198,8 @@ staging
 stardate
 stylable
 StyleManager
+submenu
+submenus
 subnets
 subpages
 subtemplates
@@ -236,3 +242,9 @@ webhooks
 with
 youtube
 YouTube
+Chatbot
+fullsize
+browsable
+breakpoint
+Casa
+plentacasa
