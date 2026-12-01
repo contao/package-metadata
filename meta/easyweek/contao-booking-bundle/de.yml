@@ -1,0 +1,16 @@
+de:
+    title: EasyWeek Booking
+    description: >
+        Online-Terminbuchung für Contao mit EasyWeek. Kunden wählen eine Leistung, einen Mitarbeiter und einen freien Termin und buchen, ohne Ihre Website zu verlassen.
+
+        Ein schwebender Button "Jetzt buchen" in der Ecke jeder Seite, ein Inhaltselement mit dem Buchungsformular in der Seite, eine ganze Buchungsseite und Links, die das Buchungsformular öffnen. Jeder Startpunkt einer Website hat seinen eigenen Buchungslink, so kann jede Website einer Multi-Domain-Installation ihren eigenen verwenden. Oberfläche auf Englisch und Deutsch.
+
+        Die Online-Buchung ist in jedem EasyWeek-Tarif enthalten, auch im kostenlosen.
+    keywords:
+        - Terminbuchung
+        - Online-Buchung
+        - Termine
+        - Terminvereinbarung
+        - Buchungs-Widget
+        - Kalender
+        - Salon

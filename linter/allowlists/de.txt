@@ -148,6 +148,7 @@ Blätterkataloge
 Body
 body
 Bonuspunkten
+Booking
 Bootstrapper
 Bordmittel
 Bots
@@ -158,7 +159,9 @@ Bspw
 bspw
 Buchnavigation
 Buchungsformular
+Buchungslink
 Buchungsportalen
+Buchungsseite
 Builder
 Buttongenerator
 bzw
