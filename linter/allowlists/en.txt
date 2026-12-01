@@ -101,6 +101,7 @@ infos
 Insert
 inserttags
 Install
+Installable
 integrations
 io
 IO
@@ -197,6 +198,7 @@ staging
 stardate
 stylable
 StyleManager
+stylesheets
 submenu
 submenus
 subnets

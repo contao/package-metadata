@@ -30,6 +30,7 @@ Amphtml
 Anbieterlisten
 Anbieterseiten
 Anfahrtskarten
+Angebotsliste
 Animated
 Animations
 Anmeldeprozess
@@ -58,6 +59,7 @@ Attributausgaben
 Attributfeldern
 Attributtypen
 Attributwertes
+Audioguides
 Auflistungsfunktionen
 Aufnahmezeitpunkt
 ausblendbares
@@ -247,6 +249,7 @@ dc
 de
 Debug
 Delete
+Designsystem
 Detailansicht
 Detailinhalt
 Detailkarten
@@ -298,6 +301,7 @@ Einzelturniere
 Elementgruppe
 Elementsets
 Elternelement
+Elternseite
 Elterntabelle
 Embed
 Embeds
@@ -434,6 +438,7 @@ Glossarbegriffe
 Grid
 Grids
 Groups
+Grundeinrichtung
 Grundgerüst
 Grundkonfiguration
 Grundseiten
@@ -464,6 +469,7 @@ Hintergrundbilder
 Hintergrundfarbe
 Hintergrundfarben
 Hintergründe
+Hinweistext
 History
 Honeypot
 Hook
@@ -485,6 +491,7 @@ Include
 Indexdateien
 individualisierbaren
 Infos
+Infoscreens
 Inhaltsboxen
 Inhaltscontainer
 Inhaltselement
@@ -712,6 +719,7 @@ Nachrichtenlisten
 Nachrichtenmaske
 Nachrichtenmoduls
 Nachrichtentext
+Nachtmodus
 native
 navbar
 Navbar
@@ -880,6 +888,8 @@ Root
 Routenplaner
 Routenplanung
 Röntgenaufnahmen
+Saisonplänen
+Saisonzeiten
 Salienz
 Scan
 Scans
@@ -921,6 +931,7 @@ Seitenbilder
 Seitenbildern
 Seiteneigenschaften
 Seiteneinstellungen
+Seitengerüst
 Seiteninformation
 Seiteninhalten
 Seitenlayout
@@ -1001,13 +1012,16 @@ Stammknoten
 Standardauswahlen
 standardmässig
 Standardrechte
+Standardzeiten
 Standortermittlung
 Standortkarte
 Startbildschirm
 Startups
 Startzeit
+Startzeiten
 Statistics
 Statistikübersicht
+Statusanzeige
 Stellenanzeigen
 Sternzeit
 Stilanpassungen
@@ -1018,6 +1032,7 @@ Style
 StyleManager
 stylen
 Styles
+Stylesheets
 Styling
 Subnetze
 Subvendoren
@@ -1092,6 +1107,7 @@ Themenwelten
 ThemeRoller
 Thumbnails
 Ticker
+Ticketlink
 tiles
 Tiles
 TimeTags
@@ -1196,6 +1212,7 @@ Wertungszahl
 Widerrufsbelehrung
 Wiederherstellungsfunktion
 with
+Wochenraster
 Wochenrhythmus
 Wochenzeiten
 Wohnparks
@@ -1226,6 +1243,7 @@ Zugriffsschutz
 Zugänglichkeitserklärung
 Zusatzfelder
 Zusatzinfos
+Zusatztermin
 überschreibbare
 Übersetzungsfelder
 Übersetzungstools

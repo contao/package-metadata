@@ -1,12 +1,23 @@
 en:
-    title: Opening hours for multiple locations
+    title: Opening hours
     description: >
-        Opening hours for several locations with regular and seasonal hours,
-        exceptions, public holidays and spontaneous closures. Content element and
-        front end modules for status, weekly overview and a closure notice,
-        plus structured data (schema.org).
+        Manage opening hours for any number of locations in one place: regular weekly hours,
+        seasonal hours with priorities, exceptions for single days (e.g. holidays) and short-notice closures
+        with a notice text. Public holidays per German state and hours past midnight are supported as well.
+        Output via a content element or a frontend module in the layouts "full", "compact" and "overview",
+        optionally with structured data (schema.org).
+        A preview in the back end shows the current status and the upcoming days.
+        Requires Contao 5.7 and PHP 8.5.
     keywords:
-        - contao
         - opening hours
-        - public holidays
+        - closed
+        - holidays
+        - season
+        - exceptions
+        - closure
+        - location
         - schema.org
+    support:
+        issues: https://github.com/derkosmonaut/opentimes_contao/issues
+        source: https://github.com/derkosmonaut/opentimes_contao
+        docs: https://github.com/derkosmonaut/opentimes_contao#readme

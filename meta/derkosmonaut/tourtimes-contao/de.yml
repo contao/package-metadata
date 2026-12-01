@@ -1,0 +1,24 @@
+de:
+    title: Führungen und regelmäßige Termine
+    description: >
+        Verwalte wiederkehrende Angebote wie Führungen oder Audioguides mit Beschreibung, Bild, Treffpunkt,
+        Dauer, Preis, Sprache und Ticketlink. Termine entstehen aus Standard- und Saisonplänen mit festen
+        Startzeiten oder Zeitfenstern. Ausnahmen (Ausfall, andere Uhrzeit, Hinweis, Zusatztermin) und spontane
+        Absagen gelten für das ganze Angebot oder einzelne Termine. Angebote lassen sich zeitlich begrenzen,
+        gesetzliche Feiertage je Bundesland werden berücksichtigt.
+        Drei Frontend-Module: Angebotsliste, Termine von heute (z. B. für den Monitor an der Kasse, vergangene
+        Termine verschwinden automatisch) und Detailansicht. Mit Vorschau im Backend, Sitemap und strukturierten
+        Daten nach schema.org. Benötigt Contao 5.7 und PHP 8.5.
+    keywords:
+        - führungen
+        - termine
+        - veranstaltungen
+        - touren
+        - museum
+        - audioguide
+        - infoscreen
+        - schema.org
+    support:
+        issues: https://github.com/derkosmonaut/tourtimes_contao/issues
+        source: https://github.com/derkosmonaut/tourtimes_contao
+        docs: https://github.com/derkosmonaut/tourtimes_contao#readme

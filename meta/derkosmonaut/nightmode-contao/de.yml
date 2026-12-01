@@ -1,0 +1,23 @@
+de:
+    title: Nachtmodus für Infoscreens
+    description: >
+        Steuert Seiten, die auf Monitoren laufen: Die Artikel einer Seite erscheinen nur während der Öffnungszeiten,
+        außerhalb davon zeigt der Monitor einen schwarzen Bildschirm, einen Artikel oder den Inhalt einer anderen Seite.
+        Die Einstellungen werden im Seitenbaum vererbt, sodass eine Elternseite (z. B. „Kassenbereich“) alle Monitore
+        darunter steuert. Vorlauf und Nachlauf, das Überbrücken von Pausen und manuelles Umschalten für Veranstaltungen
+        oder Wartung sind möglich. Eine Statusanzeige nennt den nächsten Wechsel und den letzten Aufruf je Monitor.
+        Ein Cronjob ist nicht nötig.
+        Die Öffnungszeiten kommen aus der Erweiterung „Öffnungszeiten“ (derkosmonaut/opentimes-contao),
+        die automatisch mitinstalliert wird. Benötigt Contao 5.7 und PHP 8.5.
+    keywords:
+        - infoscreen
+        - monitor
+        - digital signage
+        - nachtmodus
+        - öffnungszeiten
+        - bildschirm
+        - kasse
+    support:
+        issues: https://github.com/derkosmonaut/nightmode_contao/issues
+        source: https://github.com/derkosmonaut/nightmode_contao
+        docs: https://github.com/derkosmonaut/nightmode_contao#readme
