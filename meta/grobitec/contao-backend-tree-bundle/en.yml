@@ -1,0 +1,16 @@
+en:
+    title: Backend Tree with resizable Navigation
+    description: >
+        Extends the Contao backend with a hierarchical tree view below the currently active
+        module in the left navigation. All levels of the current trail remain clearly visible
+        and directly clickable even with deeply nested elements. Additionally, the width of
+        the left navigation column can be freely resized with the mouse and is persisted in
+        the browser.
+    keywords:
+        - contao
+        - backend
+        - navigation
+        - tree
+        - breadcrumb
+        - sidebar
+        - resize
