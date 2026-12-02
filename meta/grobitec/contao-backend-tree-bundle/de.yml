@@ -1,5 +1,5 @@
 de:
-    title: Backend-Baumstruktur mit größenveränderbarer Navigation
+    title: Baumstruktur in der Backend-Navigation
     description: >
         Erweitert das Contao-Backend um eine hierarchische Baumstruktur unterhalb des aktuell
         aktiven Elements. Auf diese Weise wird die Breadcrump-Navigation in der linken Seite der Navigation hierarchisch dargestellt.
