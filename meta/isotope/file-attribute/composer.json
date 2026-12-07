@@ -1,0 +1,27 @@
+{
+    "name": "isotope/file-attribute",
+    "type": "contao-bundle",
+    "description": "File attribute extension for Isotope eCommerce",
+    "keywords": ["contao", "isotope", "attribute", "file"],
+    "homepage": "https://extensions.terminal42.ch/p/isotope-file-attribute",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "terminal42 gmbh",
+            "homepage": "https://www.terminal42.ch"
+        }
+    ],
+    "support": {
+        "email": "info@terminal42.ch"
+    },
+    "require": {
+        "php": "^8.3",
+        "contao/core-bundle": "^5.7",
+        "isotope/isotope-core": "^3.0",
+        "doctrine/dbal": "^4.3",
+        "symfony/dependency-injection": "^7.4",
+        "symfony/http-kernel": "^7.4",
+        "symfony/translation": "^7.4",
+        "symfony/translation-contracts": "^3.0"
+    }
+}

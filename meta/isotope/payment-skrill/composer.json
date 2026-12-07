@@ -16,12 +16,5 @@
         "ext-intl": "*",
         "contao/core-bundle": "^4.9",
         "isotope/isotope-core": "^2.8"
-    },
-    "require-dev": {
-        "contao/manager-plugin": "^2.0",
-        "terminal42/contao-build-tools": "dev-main"
-    },
-    "conflict": {
-        "contao/manager-plugin": "<2.0 || >=3.0"
     }
 }

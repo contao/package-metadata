@@ -113,6 +113,7 @@ Bestellsystem
 Bestellterminal
 Bestätigungscodes
 Bestätigungsmails
+Bestellabläufe
 Besuchererweiterung
 Besucherfragen
 Betreiberseiten
@@ -234,7 +235,9 @@ Dateiauswahl
 Dateibaum
 Dateireferenzen
 Dateityp
+Dateitypen
 Dateiverwaltung
+Datenbankmigration
 Datenbanksicherung
 Datenbanktabelle
 Datenbehälter
@@ -250,6 +253,7 @@ Datenvervollständigung
 DC
 dc
 de
+Debitkarten
 Debug
 Delete
 Designsystem
@@ -662,6 +666,7 @@ MATE
 Materialize
 Matrixfragen
 Mausrad
+Medienverwaltung
 Mega
 Megamenu
 Mehrfachauswahl
@@ -753,6 +758,7 @@ one
 One
 Onepage
 Onlineshop
+Onlineshops
 Onpage
 Open
 OpenAI
@@ -807,11 +813,13 @@ Positionsverfolgung
 Posts
 pre
 Preisdetails
+Preismodell
 Preistabelle
 Preview
 Privacy
 Product
 production
+Produktattribute
 Produktdaten
 Produktdetails
 Produkteigenschaften
@@ -1169,6 +1177,7 @@ Verkaufsobjekte
 verkaufsstarker
 Vermietungsabteilung
 vermietungsoptimierte
+Versandkonfiguration
 Versandmodul
 Versandmoduls
 Verschlüsselungsklasse
@@ -1193,6 +1202,7 @@ Volltextsuche
 Vorjahressieger
 Vorlagedatei
 Vorschaubild
+Vorschaubildern
 Vorschaubilder
 Vorschauleiste
 Wallets
@@ -1200,6 +1210,7 @@ Warenkorbfunktionen
 Warenkorbregeln
 Webanwendungen
 Webentwicklung
+Webhooks
 Webseite
 Webseitenbesucher
 Webseitenstatistiken
@@ -1230,10 +1241,14 @@ Währungsfeld
 yes
 youtube
 YouTube
+Zahlungs
+Zahlungsart
 Zahlungsarten
+Zahlungsmethode
 Zahlungsmethoden
 Zahlungsmodul
 Zahlungsmoduls
+Zahlungsstatus
 Zeitfenstern
 zeitintensiven
 zeitintensiver

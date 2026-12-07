@@ -427,6 +427,7 @@ Newsletter2Go
 Newslist
 newsticker
 Newsticker
+Nexi
 Nominatim
 nuLiga
 OAuth
@@ -540,6 +541,7 @@ Selling
 send
 SEO
 SERP
+SEPA
 serverabhängig
 Sharepoint
 Shariff
