@@ -68,7 +68,6 @@ etc
 eventlist
 exposés
 extensibility
-exension
 favicons
 Filemanager
 filesystem
