@@ -1,0 +1,19 @@
+en:
+    title: Footnotes
+    description: >
+        Footnotes for text elements: insert them in the rich text editor, number them automatically and output
+        them as an accessible list with back links. A footnote can be reused and keeps its number.
+
+        Optionally, the footnotes are numbered continuously across a page and all of its subpages. The list
+        can also be added to the page layout. A backend module shows all footnotes in the site structure.
+        Custom editor templates are kept. For Contao 5.7 and 6.
+    keywords:
+        - footnotes
+        - footnote
+        - notes
+        - references
+        - citations
+        - editor
+        - accessibility
+    suggest:
+        contao/news-bundle: Footnotes in news

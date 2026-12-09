@@ -1352,3 +1352,5 @@ Anonymisierung
 Aufbewahrungsfrist
 Lizenzprüfung
 Shopdaten
+barrierearme
+Rücksprüngen
