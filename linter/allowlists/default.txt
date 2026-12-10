@@ -443,6 +443,7 @@ OpenGraph
 OpenGraph-Protocol
 OpenImmo
 OpenLayers
+OpenLigaDB
 OpenStreetMap
 OpenStreetMaps
 opentimes

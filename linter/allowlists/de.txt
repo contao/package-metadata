@@ -150,6 +150,7 @@ Blätterfunktion
 Blätterkataloge
 Body
 body
+Bonusfragen
 Bonuspunkten
 Booking
 Bootstrapper
@@ -625,6 +626,7 @@ Lieferadresse
 Lieferanschrift
 Lieferdiensten
 Life
+Ligatabelle
 LinkedIn
 Linksammlungen
 Linksplitter
@@ -844,6 +846,7 @@ Properties
 Protocol
 Pull
 Pulse
+Punkteberechnung
 Punktgleichheit
 Push
 PWA
@@ -1004,6 +1007,7 @@ span
 Speed
 Speisenpläne
 Spiders
+Spielerkader
 Spielerregister
 Spielersuche
 splitter
@@ -1124,6 +1128,7 @@ Ticketlink
 tiles
 Tiles
 TimeTags
+Tippspiel
 Titelattribut
 Titelleiste
 tmp
