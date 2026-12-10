@@ -1,0 +1,22 @@
+en:
+    title: Night mode for info screens
+    description: >
+        Controls pages shown on screens: the articles of a page are only displayed during opening hours,
+        outside of them the screen shows a black page, an article or the content of another page.
+        Settings are inherited in the page tree, so one parent page (e.g. "Ticket desk") controls all screens below it.
+        Lead and follow-up times, bridging breaks and manual switching for events or maintenance are supported.
+        A status display shows the next change and the last request per screen. No cronjob required.
+        Opening hours come from the extension "Opening hours" (derkosmonaut/opentimes-contao),
+        which is installed automatically. Requires Contao 5.7 and PHP 8.5.
+    keywords:
+        - info screen
+        - monitor
+        - digital signage
+        - night mode
+        - opening hours
+        - display
+    homepage: https://www.bbsmedien.de
+    support:
+        issues: https://github.com/derkosmonaut/nightmode_contao/issues
+        source: https://github.com/derkosmonaut/nightmode_contao
+        docs: https://github.com/derkosmonaut/nightmode_contao#readme

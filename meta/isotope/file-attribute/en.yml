@@ -1,0 +1,11 @@
+en:
+    title: File Attribute for Isotope eCommerce
+    description: >
+        Add product manuals, spec sheets, images, and other media to your Isotope 3 products directly from the
+        Contao file manager. The Files and folders attribute lets you select one or more files or folders per product,
+        restrict the selection to a specific directory or file type, and choose how the selection appears in the backend,
+        including image thumbnails or a list of files inside selected folders.
+
+        File Attribute replaces the built-in File tree, Downloads, and Media management product attributes from Isotope 2.
+        When you upgrade to Isotope 3, the extension’s database migration converts existing attributes of these types to
+        the new Files and folders attribute.

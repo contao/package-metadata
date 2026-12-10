@@ -1,0 +1,19 @@
+de:
+    title: Fußnoten
+    description: >
+        Fußnoten für Text-Elemente: im Editor einfügen, automatisch nummerieren und als barrierearme Liste
+        mit Rücksprüngen ausgeben. Eine Fußnote lässt sich mehrfach verwenden und behält ihre Nummer.
+
+        Auf Wunsch werden die Fußnoten über eine Seite und alle Unterseiten durchgehend nummeriert. Die Liste
+        lässt sich auch im Seitenlayout einbinden. Ein Backend-Modul zeigt alle Fußnoten in der Seitenstruktur.
+        Eigene Editor-Templates bleiben erhalten. Für Contao 5.7 und 6.
+    keywords:
+        - Fußnoten
+        - Fußnote
+        - Anmerkungen
+        - Quellenangaben
+        - Einzelnachweise
+        - Editor
+        - Barrierefreiheit
+    suggest:
+        contao/news-bundle: Fußnoten in Nachrichten

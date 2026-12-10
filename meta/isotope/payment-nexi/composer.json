@@ -1,0 +1,30 @@
+{
+    "name": "isotope/payment-nexi",
+    "description": "Nexi implementation for Isotope eCommerce",
+    "keywords": ["isotope", "payment", "nexi", "checkout"],
+    "homepage": "https://extensions.terminal42.ch/p/isotope-nexi",
+    "type": "contao-bundle",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "terminal42 gmbh",
+            "homepage": "https://www.terminal42.ch"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "contao/core-bundle": "^5.7",
+        "isotope/isotope-core": "^3.0",
+        "nexi-checkout/php-payment-sdk": "^0.16",
+        "doctrine/dbal": "^4.3",
+        "symfony/config": "^7.4",
+        "symfony/dependency-injection": "^7.4",
+        "symfony/http-client": "^7.4",
+        "symfony/http-foundation": "^7.4",
+        "symfony/http-kernel": "^7.4",
+        "symfony/routing": "^7.4",
+        "symfony/http-client-contracts": "^3.0",
+        "psr/log": "^1.1 || 2.0 || ^3.0",
+        "monolog/monolog": "^3.5"
+    }
+}
