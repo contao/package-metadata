@@ -1105,6 +1105,7 @@ Templatehint
 terminal
 Terminart
 Terminbuchung
+Tracker
 Testimonial
 Testimonials
 Textarea

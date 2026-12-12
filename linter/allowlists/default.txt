@@ -196,6 +196,7 @@ etracker
 EuF
 euf
 Eventlist
+enabled
 excel
 Excel
 Exception
@@ -214,6 +215,7 @@ Fenepedia
 FFmpeg
 Fieldset
 fieldset
+false
 file
 Flex
 flexImages
@@ -285,10 +287,13 @@ heimrichhannot
 heimseiten
 Heusschen
 HIBP
+HITSTEPS
+Hitsteps
 Hints
 HMAC
 Hofff
 hofff
+hitsteps
 Host
 Htaccess
 HTML
@@ -709,6 +714,7 @@ XLS
 xls
 XLSX
 YAML
+yaml
 yml
 YouTube
 Zammad
