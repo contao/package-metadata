@@ -1,0 +1,28 @@
+de:
+    title: Hitsteps Analytics
+    description: |
+        Echtzeit-Web-Analyse und Heatmaps für deine Contao-Website. Sieh, woher deine Besucher kommen und was sie als Nächstes tun, folge ihren Wegen und erkenne Abbrüche, mit Live-Besucher-Feed und Analyse deiner Seiten.
+
+        Das Bundle fügt den Hitsteps-Tracker automatisch in dein Frontend ein. Du trägst nur deinen 32-stelligen Site-Code in die Bundle-Konfiguration ein, und Hitsteps übernimmt den Rest.
+
+        - Echtzeit-Analyse: Live-Besucher-Feed, Traffic-Quellen, Seitenaufrufe
+        - Heatmaps und Analyse deiner wichtigsten Seiten
+        - Datenschutz: standardmäßig maskiert Hitsteps den letzten Teil der IP-Adresse jedes Besuchers, bevor sie gespeichert wird
+        - Einmaliges Setup: dein 32-stelliger Site-Code in config.yaml oder der Umgebungsvariablen HITSTEPS_CODE
+        - Tracking jederzeit pausieren mit hitsteps.enabled: false
+        - Funktioniert mit Contao 5.3 LTS, 5.7 LTS und 6.0 auf PHP 8.1 oder neuer, je nach Anforderung deiner Contao-Version
+
+        Lege dein kostenloses Hitsteps-Konto an und messe deine Contao-Website in wenigen Minuten.
+    keywords:
+        - analyse
+        - webanalyse
+        - echtzeit
+        - besucher
+        - heatmaps
+        - tracking
+        - hitsteps
+    support:
+        docs: https://www.hitsteps.com/plugin/?type=contao
+        issues: https://github.com/Hitsteps/contao-analytics/issues
+        source: https://github.com/Hitsteps/contao-analytics
+        email: support@hitsteps.com
