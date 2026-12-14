@@ -912,6 +912,7 @@ Schachaufgaben
 Schachbund
 Schachbundes
 Schachchronik
+Schachligen
 Schachspielern
 Schachturnier
 Schachturniere
