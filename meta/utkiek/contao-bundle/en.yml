@@ -1,0 +1,21 @@
+en:
+    title: Utkiek
+    description: >
+        Utkiek checks your website from the outside, the way a visitor sees it: which cookies are set, which trackers and third-party services are loaded, and whether fonts come from external servers. This extension connects your Contao installation to your Utkiek account and shows the result in the back end.
+
+        The extension proves that you are entitled to have the website checked, without any changes to your layout. In the back end you see a traffic light, the open findings with a link to the details, and the third-party services your website loads. If you like, a new scan starts after a package has been installed or updated. You can add the badge as a content element or insert tag; the image is served from your own website.
+
+        You need an Utkiek account. The Free plan is permanently free of charge and covers one domain with one scan per month. The badge and scans after changes require the Professional plan. The extension only sends data once you have entered a key, and then only the key, the address of your website and the version of the extension. No visitor data is transmitted.
+    keywords:
+        - privacy
+        - GDPR
+        - cookies
+        - trackers
+        - fonts
+        - Google Fonts
+        - website check
+        - scan
+        - badge
+    support:
+        issues: https://github.com/0xcc-code/contao-utkiek/issues
+        docs: https://utkiek.eu/contao-website-check

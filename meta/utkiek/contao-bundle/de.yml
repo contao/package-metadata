@@ -1,0 +1,21 @@
+de:
+    title: Utkiek
+    description: >
+        Utkiek prüft deine Website von außen, so wie ein Besucher sie sieht: welche Cookies gesetzt werden, welche Tracker und Dienste von Dritten geladen werden und ob Schriften von fremden Servern kommen. Diese Erweiterung verbindet deine Contao-Installation mit deinem Konto bei Utkiek und zeigt das Ergebnis im Backend.
+
+        Die Erweiterung erbringt den Nachweis, dass du die Website prüfen lassen darfst, ohne dass du dein Layout anfassen musst. Im Backend siehst du eine Ampel, die offenen Befunde mit Link zu den Details und die Dienste von Dritten, die deine Website lädt. Auf Wunsch startet nach der Installation oder Aktualisierung eines Pakets ein neuer Scan. Das Siegel bindest du als Inhaltselement oder Insert-Tag ein, das Bild liegt dabei auf deiner eigenen Website.
+
+        Du brauchst ein Konto bei Utkiek. Der kostenlose Plan gilt dauerhaft und umfasst eine Domain mit einem Scan im Monat. Das Siegel und Scans nach Änderungen gibt es ab dem Professional-Plan. Die Erweiterung sendet erst Daten, wenn du einen Schlüssel eingetragen hast, und dann nur den Schlüssel, die Adresse deiner Website und die Version der Erweiterung. Daten deiner Besucher werden nicht übertragen.
+    keywords:
+        - Datenschutz
+        - DSGVO
+        - Cookies
+        - Tracker
+        - Schriften
+        - Google Fonts
+        - Website-Check
+        - Scan
+        - Siegel
+    support:
+        issues: https://github.com/0xcc-code/contao-utkiek/issues
+        docs: https://utkiek.eu/contao-website-check
