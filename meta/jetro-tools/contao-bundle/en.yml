@@ -1,0 +1,16 @@
+en:
+    title: Jetro
+    description: >
+        Transfers public events from the church management software Jetro to your Contao calendars. New, changed and cancelled events appear on the website automatically, with location, image and links to the livestream and registration. Deleted future events are removed there as well.
+
+        You assign Jetro calendars to your Contao calendars. Jetro only changes events that it has created itself. Four layouts for the event list of the Contao core are included: slider, large image cards, compact cards and a list with thumbnails.
+
+        You need a Jetro account to use this extension.
+    keywords:
+        - Jetro
+        - church
+        - congregation
+        - church management
+        - calendar
+        - events
+        - church service
