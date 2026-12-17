@@ -1,0 +1,19 @@
+de:
+    title: Jetro
+    description: >
+        Übernimmt öffentliche Termine aus der Gemeindesoftware Jetro in deine Contao-Kalender. Neue, geänderte und abgesagte Termine erscheinen automatisch auf der Website, mit Ort, Bild sowie Links zu Livestream und Anmeldung. Gelöschte künftige Termine verschwinden auch dort.
+
+        Du ordnest Jetro-Kalender deinen Contao-Kalendern zu. Jetro ändert nur Termine, die es selbst angelegt hat. Für die Terminliste aus dem Contao-Kern sind vier Darstellungen dabei: Slider, große Bildkarten, kompakte Karten und eine Liste mit Vorschaubild.
+
+        Für die Nutzung brauchst du ein Konto bei Jetro.
+    keywords:
+        - Jetro
+        - Gemeinde
+        - Kirche
+        - Gemeindesoftware
+        - Kalender
+        - Termine
+        - Veranstaltungen
+        - Gottesdienst
+    support:
+        docs: https://www.jetro.tools/wissen/termine-contao-gemeinde-website/
