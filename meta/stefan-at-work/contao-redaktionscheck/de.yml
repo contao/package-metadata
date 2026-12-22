@@ -1,0 +1,24 @@
+de:
+    title: Redaktionscheck
+    description: >
+        Der Redaktionscheck findet Barrierefreiheitsfehler, die beim Pflegen von Inhalten entstehen: Bilder ohne Alternativtext, Links namens „hier“, Tabellen ohne Kopfzeile, Formularfelder ohne Beschriftung oder PDF-Dateien ohne Struktur. Grundlage ist die WCAG 2.2.
+
+        Die Funde stehen in einer Übersicht im Backend, sortiert nach Seite. Zu jedem Fund liest du, was zu tun ist, und kommst mit einem Klick zur richtigen Stelle. Redakteure sehen nur Funde in Bereichen, die sie bearbeiten dürfen.
+
+        Außerdem misst die Erweiterung Farbkontraste und Schriftgrößen an den fertigen Seiten und erkennt Text in Bildern. Alles läuft auf deinem Server und in deinem Browser, ohne fremde Dienste.
+    keywords:
+        - Barrierefreiheit
+        - barrierefrei
+        - WCAG
+        - BFSG
+        - Alternativtext
+        - Kontrast
+        - Redaktion
+        - Prüfung
+    support:
+        issues: https://github.com/stefan-at-work/contao-redaktionscheck/issues
+        docs: https://github.com/stefan-at-work/contao-redaktionscheck#readme
+    suggest:
+        contao/news-bundle: Prüft zusätzlich Nachrichten.
+        contao/calendar-bundle: Prüft zusätzlich Termine.
+        contao/faq-bundle: Prüft zusätzlich häufig gestellte Fragen.
