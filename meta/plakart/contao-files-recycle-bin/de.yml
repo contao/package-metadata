@@ -1,0 +1,14 @@
+de:
+    title: Contao Files Recycle Bin
+    homepage: https://plakart.de
+    description: >
+        Papierkorb für den Contao-Dateimanager. Gelöschte Dateien über das Core-Modul „Wiederherstellung“ wiederherstellen
+    keywords:
+        - contao
+        - files
+        - contao-bundle
+        - papierkorb
+        - wiederherstellen
+    support:
+        issues: https://github.com/plakart/contao-files-recycle-bin/issues
+        docs: https://github.com/plakart/contao-files-recycle-bin
