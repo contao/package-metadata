@@ -1,11 +1,11 @@
 en:
     title: Contao Auto Backup
     description: >
-        No more backups that need a configuration file or a cron job at your hosting provider first. Install Contao Auto Backup — done. From now on, Contao backs up your database once a day.
+        Backups you no longer have to think about. Contao Auto Backup saves your website every day on its own — no cron job, no configuration file. Install it and your database is backed up daily from now on.
 
-        The backup starts with the first page view after midnight and is stored compressed in `var/backups`. Contao cleans up old backups on its own. The system log tells you whether everything worked. The backup runs directly in Contao, so it also works on hosts that do not allow separate PHP processes.
+        Connect your own Dropbox — and all your files are stored safely outside the server as well. Only changes are uploaded, previous versions are kept for 180 days. If a backup needs your attention, you get an e-mail.
 
-        If you like, the database and files are also saved to your own Dropbox every day: connect once in the back end, done. If a backup fails, you get an e-mail.
+        Ideal for agencies: any number of websites in one Dropbox, each in its own folder. Set it up once and it just runs.
     keywords:
         - backup
         - database

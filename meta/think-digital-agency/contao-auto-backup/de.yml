@@ -1,11 +1,11 @@
 de:
     title: Contao Auto Backup
     description: >
-        Schluss mit Backups, für die du erst eine Konfigurationsdatei anpassen oder beim Anbieter einen Cronjob anlegen musst. Contao Auto Backup installieren — fertig. Ab sofort sichert Contao deine Datenbank einmal am Tag.
+        Backups, um die du dich nicht mehr kümmern musst. Contao Auto Backup sichert deine Website jeden Tag von selbst — ohne Cronjob und ohne Konfigurationsdatei. Installieren genügt, und deine Datenbank wird ab sofort täglich gesichert.
 
-        Das Backup startet beim ersten Seitenaufruf nach Mitternacht und liegt komprimiert auf deinem Server. Alte Backups räumt Contao selbst auf. Ob alles geklappt hat, siehst du im System-Log. Das Backup läuft direkt in Contao und funktioniert deshalb auch bei Anbietern, die keine eigenen PHP-Prozesse erlauben.
+        Du verbindest deine eigene Dropbox — und auch alle Dateien liegen sicher außerhalb des Servers. Übertragen werden nur Änderungen, frühere Fassungen bleiben 180 Tage im Archiv. Braucht ein Backup deine Aufmerksamkeit, bekommst du eine E-Mail.
 
-        Auf Wunsch landen Datenbank und Dateien zusätzlich jeden Tag in deiner eigenen Dropbox: im Backend einmal verbinden, fertig. Scheitert ein Backup, bekommst du eine E-Mail.
+        Ideal für Agenturen: beliebig viele Websites in einer Dropbox, jede in ihrem eigenen Ordner. Einmal einrichten, dann läuft es.
     keywords:
         - backup
         - datenbank
