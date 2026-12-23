@@ -1,0 +1,20 @@
+en:
+    title: Contao Auto Backup
+    description: >
+        No more backups that need a configuration file or a cron job at your hosting provider first. Install Contao Auto Backup — done. From now on, Contao backs up your database once a day.
+
+        The backup starts with the first page view after midnight and is stored compressed in `var/backups`. Contao cleans up old backups on its own. The system log tells you whether everything worked. The backup runs directly in Contao, so it also works on hosts that do not allow separate PHP processes.
+
+        No setting, no back end module, no wizard. Just a backup every day.
+    keywords:
+        - backup
+        - database
+        - database backup
+        - automatic
+        - cron
+        - Contao 4.13
+        - Contao 5
+        - Contao 6
+    support:
+        issues: https://github.com/think-digital-agency/contao-auto-backup/issues
+        docs: https://github.com/think-digital-agency/contao-auto-backup#readme
