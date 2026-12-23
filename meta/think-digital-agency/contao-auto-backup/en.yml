@@ -1,0 +1,21 @@
+en:
+    title: Contao Auto Backup
+    description: >
+        Backups you no longer have to think about. Contao Auto Backup saves your website every day on its own — no cron job, no configuration file. Install it and your database is backed up daily from now on.
+
+        Connect your own Dropbox — and all your files are stored safely outside the server as well. Only changes are uploaded, previous versions are kept for 180 days. If a backup needs your attention, you get an e-mail.
+
+        Ideal for agencies: any number of websites in one Dropbox, each in its own folder. Set it up once and it just runs.
+    keywords:
+        - backup
+        - database
+        - database backup
+        - automatic
+        - cron
+        - dropbox
+        - Contao 4.13
+        - Contao 5
+        - Contao 6
+    support:
+        issues: https://github.com/think-digital-agency/contao-auto-backup/issues
+        docs: https://github.com/think-digital-agency/contao-auto-backup#readme
