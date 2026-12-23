@@ -24,6 +24,7 @@ Aliases
 Allergenen
 Alliance
 alone
+Alternativtext
 AMPHTML
 amphtml
 Amphtml
@@ -84,6 +85,7 @@ Bannervorlage
 barrierearm
 Barrierearm
 Barrierefreiheits
+Barrierefreiheitsfehler
 base
 Basisbibliotheken
 Baumstruktur
@@ -347,6 +349,7 @@ Fahrzeuginformationen
 Fahrzeugmanager
 Fallback
 Farbanpassungen
+Farbkontraste
 Farbschemata
 Farbschemen
 Farbwerten

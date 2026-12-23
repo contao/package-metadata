@@ -1,0 +1,23 @@
+en:
+    title: Redaktionscheck
+    description: >
+        Redaktionscheck finds accessibility problems that occur while editing content: images without alternative text, links called "here", tables without a header, form fields without a label or PDF files without a structure. It is based on WCAG 2.2.
+
+        The findings are listed in the back end, sorted by page. Each one explains what to do and takes you to the right place with one click. Editors only see findings in areas they are allowed to edit.
+
+        The extension also measures colour contrast and font sizes on the finished pages and recognises text in images. Everything runs on your server and in your browser, without third-party services.
+    keywords:
+        - accessibility
+        - a11y
+        - WCAG
+        - alternative text
+        - contrast
+        - editors
+        - check
+    support:
+        issues: https://github.com/stefan-at-work/contao-redaktionscheck/issues
+        docs: https://github.com/stefan-at-work/contao-redaktionscheck#readme
+    suggest:
+        contao/news-bundle: Also checks news.
+        contao/calendar-bundle: Also checks events.
+        contao/faq-bundle: Also checks frequently asked questions.
