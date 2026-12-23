@@ -1,0 +1,13 @@
+en:
+    title: Contao Files Recycle Bin
+    homepage: https://plakart.de
+    description: >
+        Recycle bin for the Contao file Manager. Restore deleted files via core module System Restore
+    keywords:
+        - contao
+        - files
+        - contao-bundle
+        - recycle
+    support:
+        issues: https://github.com/plakart/contao-files-recycle-bin/issues
+        docs: https://github.com/plakart/contao-files-recycle-bin
