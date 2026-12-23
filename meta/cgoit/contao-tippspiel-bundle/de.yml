@@ -1,0 +1,29 @@
+de:
+    title: Tippspiel für Fußball-Ligen
+
+    description: >
+        Mit dieser Erweiterung wird aus deiner Contao-Installation ein Tippspiel
+        für Fußball-Ligen. Mitglieder tippen Spielergebnisse und Bonusfragen,
+        die Erweiterung berechnet Punkte, Ranglisten und die Ligatabelle.
+
+        Spielplan und Ergebnisse kommen automatisch aus OpenLigaDB, Spielerkader
+        auf Wunsch aus Wikipedia. Die Punkteberechnung stellst du für jede Saison
+        ein. Einsätze und Gewinne lassen sich verwalten, Erinnerungen und
+        Ranglisten werden über das Notification Center per E-Mail verschickt.
+
+        Neue Mitspieler registrieren sich selbst und werden von dir
+        freigeschaltet. Das mitgelieferte Aussehen kannst du anpassen oder
+        abschalten.
+
+    keywords:
+        - Tippspiel
+        - Fußball
+        - Bundesliga
+        - Rangliste
+        - Tabelle
+        - Spielplan
+        - Mitglieder
+        - OpenLigaDB
+
+    support:
+        docs: https://github.com/cgoIT/contao-tippspiel-bundle/blob/main/docs/admin-handbuch.md

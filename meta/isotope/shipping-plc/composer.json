@@ -18,17 +18,22 @@
         }
     ],
     "require": {
-        "php": "^7.4 || ^8.0",
-        "contao/core-bundle": "^4.9",
-        "isotope/isotope-core": "^2.8",
-        "phpro/soap-client": "^2.0"
-    },
-    "require-dev": {
-        "contao/manager-plugin": "^2.0",
-        "contao/core-bundle": "4.9.*",
-        "terminal42/contao-build-tools": "dev-main"
-    },
-    "conflict": {
-        "contao/manager-plugin": "<2.0 || >= 3.0"
+        "php": "^8.4",
+        "contao/core-bundle": "^5.7",
+        "isotope/isotope-core": "^3.0",
+        "phpro/soap-client": "^6.0",
+        "doctrine/dbal": "^4.3",
+        "php-soap/encoding": "^0.35",
+        "php-soap/wsdl": "^1.22",
+        "php-standard-library/type": "^6.2",
+        "symfony/config": "^7.4",
+        "symfony/dependency-injection": "^7.4",
+        "symfony/event-dispatcher": "^7.4",
+        "symfony/http-foundation": "^7.4",
+        "symfony/http-kernel": "^7.4",
+        "symfony/routing": "^7.4",
+        "symfony/security-bundle": "^7.4",
+        "symfony/security-core": "^7.4",
+        "symfony/translation-contracts": "^3.7"
     }
 }

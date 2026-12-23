@@ -1,0 +1,13 @@
+en:
+  title: Backend Buttons
+  description: >
+    Makes backend operations (such as copy, move, delete, details, versions and custom
+    extension operations) directly visible as icon buttons in Contao 5.7 again instead of
+    hiding them in the dropdown menu. Automatically detects all backend tables and operations.
+  keywords:
+    - backend
+    - buttons
+    - operations
+    - icons
+    - dca
+    - contao 5.7

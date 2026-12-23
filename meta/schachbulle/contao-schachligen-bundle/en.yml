@@ -1,0 +1,15 @@
+en:
+    title: Chess leagues
+    description: >
+        Manages team championships in chess: competitions with freely nested leagues and divisions, teams with registered players including substitutes from lower teams of the same club, pairings with results per board and a round-robin schedule based on the Berger tables.
+
+        A frontend module shows the standings, cross table, schedule, progress table and player statistics with rating performance for every division of the selected competition.
+    keywords:
+        - chess
+        - league
+        - division
+        - team match
+        - cross table
+        - standings
+    support:
+        source: https://github.com/Samson1964/contao-schachligen-bundle

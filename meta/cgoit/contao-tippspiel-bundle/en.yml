@@ -1,0 +1,27 @@
+en:
+    title: Prediction Game for Football Leagues
+
+    description: >
+        This extension turns your Contao installation into a prediction game for
+        football leagues. Members predict match results and answer bonus
+        questions, and the extension calculates points, rankings and the league
+        table.
+
+        Fixtures and results are imported automatically from OpenLigaDB, and
+        squads optionally from Wikipedia. Scoring is configured per season.
+        Stakes and prizes can be managed, and reminders and rankings are sent by
+        email through the Notification Center.
+
+        New players register themselves and are approved by you. The bundled
+        styling can be adjusted or switched off.
+
+    keywords:
+        - Prediction game
+        - Football
+        - Soccer
+        - Bundesliga
+        - Ranking
+        - League table
+        - Fixtures
+        - Members
+        - OpenLigaDB

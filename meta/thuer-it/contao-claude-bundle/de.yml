@@ -1,0 +1,10 @@
+de:
+    title: Claude MCP-Server für Contao
+    description: >
+        Stellt deine Contao-Installation als MCP-Server für Claude bereit. Claude liest und pflegt Seiten,
+        Artikel, Inhaltselemente, Nachrichten und Dateien, immer mit den Rechten deines Backend-Zugangs.
+    keywords:
+        - Claude
+        - MCP
+        - KI
+        - Redaktion

@@ -1,0 +1,23 @@
+en:
+    title: Departments for members and forms
+    description: >
+        Create departments and assign members to them. A member can belong to several departments,
+        the department heads (one or more members) are set on the department itself, and a general
+        e-mail address is optional.
+        A new form field "Department" in the form generator additionally sends the message to the heads
+        or the address of a department: either chosen by the visitor or automatically to the department
+        of the logged-in member. The e-mail addresses never reach the frontend.
+        Requires Contao 5.7.
+    keywords:
+        - departments
+        - members
+        - form
+        - form generator
+        - recipients
+        - e-mail
+        - club
+    homepage: https://www.bbsmedien.de
+    support:
+        issues: https://github.com/derkosmonaut/departments_contao/issues
+        source: https://github.com/derkosmonaut/departments_contao
+        docs: https://github.com/derkosmonaut/departments_contao#readme

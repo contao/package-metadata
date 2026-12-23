@@ -1,0 +1,25 @@
+en:
+    title: Guided tours and recurring dates
+    description: >
+        Manage recurring offers such as guided tours or audio guides with description, image, meeting point,
+        duration, price, language and ticket link. Dates are generated from regular and seasonal schedules with
+        fixed start times or time windows. Exceptions (cancellation, different time, notice, extra date) and
+        short-notice cancellations apply to the whole offer or to single dates. Offers can be limited in time,
+        and public holidays per German state are taken into account.
+        Three frontend modules: list of offers, today's dates (e.g. for the screen at the ticket desk, past dates
+        disappear automatically) and a detail view. Includes a back end preview, sitemap support and structured
+        data (schema.org). Requires Contao 5.7 and PHP 8.5.
+    keywords:
+        - guided tours
+        - tours
+        - dates
+        - events
+        - museum
+        - audio guide
+        - info screen
+        - schema.org
+    homepage: https://www.bbsmedien.de
+    support:
+        issues: https://github.com/derkosmonaut/tourtimes_contao/issues
+        source: https://github.com/derkosmonaut/tourtimes_contao
+        docs: https://github.com/derkosmonaut/tourtimes_contao#readme

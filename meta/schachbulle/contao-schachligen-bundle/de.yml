@@ -1,0 +1,15 @@
+de:
+    title: Schachligen
+    description: >
+        Verwaltet Meisterschaften für Mannschaften im Schach: Wettbewerbe mit beliebig gegliederten Ligen und Staffeln, Mannschaften mit gemeldeten Spielern samt Ersatz aus tieferen Mannschaften desselben Vereins, Paarungen mit Ergebnissen je Brett und einen Spielplan nach Berger.
+
+        Ein Frontendmodul zeigt nach Auswahl des Wettbewerbs für jede Staffel Tabelle, Kreuztabelle, Spielplan, Fortschrittstabelle und eine Statistik der Spieler mit DWZ-Leistung.
+    keywords:
+        - Schach
+        - Liga
+        - Staffel
+        - Mannschaftskampf
+        - Kreuztabelle
+        - Meldeliste
+    support:
+        source: https://github.com/Samson1964/contao-schachligen-bundle

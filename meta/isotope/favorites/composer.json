@@ -1,0 +1,30 @@
+{
+    "name": "isotope/favorites",
+    "type": "contao-bundle",
+    "description": "Favorites extension for Isotope eCommerce",
+    "keywords": ["contao", "isotope", "favorites"],
+    "homepage": "https://extensions.terminal42.ch/p/isotope-favorites",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "terminal42 gmbh",
+            "homepage": "https://www.terminal42.ch"
+        }
+    ],
+    "support": {
+        "email": "info@terminal42.ch"
+    },
+    "require": {
+        "php": "^8.3",
+        "contao/core-bundle": "^5.7",
+        "isotope/isotope-core": "^3.0",
+        "symfony/dependency-injection": "^7.4",
+        "symfony/event-dispatcher": "^7.4",
+        "symfony/event-dispatcher-contracts": "^3.0",
+        "symfony/http-foundation": "^7.4",
+        "symfony/http-kernel": "^7.4",
+        "symfony/service-contracts": "^3.2",
+        "symfony/translation-contracts": "^3.0",
+        "twig/twig": "^3.21"
+    }
+}

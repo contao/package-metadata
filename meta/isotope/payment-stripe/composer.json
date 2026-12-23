@@ -12,16 +12,17 @@
         }
     ],
     "require": {
-        "php": "^7.4 || ^8.0",
-        "contao/core-bundle": "^4.9",
-        "isotope/isotope-core": "^2.7",
-        "stripe/stripe-php": "^7.77"
-    },
-    "require-dev": {
-        "contao/manager-plugin": "^2.0",
-        "terminal42/contao-build-tools": "dev-main"
-    },
-    "conflict": {
-        "contao/manager-plugin": "<2.0 || >=3.0"
+        "php": "^8.3",
+        "contao/core-bundle": "^5.7.4",
+        "isotope/isotope-core": "^3.0",
+        "psr/log": "^1.1 || 2.0 || ^3.0",
+        "stripe/stripe-php": "^21.3",
+        "symfony/config": "^7.4",
+        "symfony/dependency-injection": "^7.4",
+        "symfony/http-foundation": "^7.4",
+        "symfony/http-kernel": "^7.4",
+        "symfony/routing": "^7.4",
+        "symfony/translation-contracts": "^3.0",
+        "doctrine/dbal": "^4.3"
     }
 }
