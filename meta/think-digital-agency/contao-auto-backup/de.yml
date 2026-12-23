@@ -5,7 +5,7 @@ de:
 
         Das Backup startet beim ersten Seitenaufruf nach Mitternacht und liegt komprimiert in `var/backups`. Alte Backups räumt Contao selbst auf. Ob alles geklappt hat, siehst du im System-Log. Das Backup läuft direkt in Contao und funktioniert deshalb auch auf Hostings, die keine eigenen PHP-Prozesse erlauben.
 
-        Keine Einstellung, kein Backend-Modul, kein Assistent. Einfach jeden Tag ein Backup.
+        Auf Wunsch landen Datenbank und Dateien zusätzlich jeden Tag in deiner eigenen Dropbox: im Backend einmal verbinden, fertig. Scheitert ein Backup, bekommst du eine E-Mail.
     keywords:
         - backup
         - datenbank
@@ -13,6 +13,7 @@ de:
         - sicherung
         - automatisch
         - cron
+        - dropbox
         - Contao 4.13
         - Contao 5
         - Contao 6

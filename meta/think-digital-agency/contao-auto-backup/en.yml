@@ -5,13 +5,14 @@ en:
 
         The backup starts with the first page view after midnight and is stored compressed in `var/backups`. Contao cleans up old backups on its own. The system log tells you whether everything worked. The backup runs directly in Contao, so it also works on hosts that do not allow separate PHP processes.
 
-        No setting, no back end module, no wizard. Just a backup every day.
+        If you like, the database and files are also saved to your own Dropbox every day: connect once in the back end, done. If a backup fails, you get an e-mail.
     keywords:
         - backup
         - database
         - database backup
         - automatic
         - cron
+        - dropbox
         - Contao 4.13
         - Contao 5
         - Contao 6
