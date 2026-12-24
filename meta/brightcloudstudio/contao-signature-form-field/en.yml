@@ -1,0 +1,16 @@
+en:
+    title: Signature Form Field
+    description: >
+        Adds a signature field to the Contao form generator, so visitors can sign a form with their mouse or finger.
+    keywords:
+        - signature
+        - form
+        - field
+        - sign
+        - bright
+        - cloud
+        - studio
+    homepage: https://www.brightcloudstudio.com
+    support:
+        issues: https://github.com/brightcloudstudio/contao-signature-form-field/issues
+        source: https://github.com/brightcloudstudio/contao-signature-form-field
