@@ -1,0 +1,27 @@
+en:
+    title: Claude access for Contao (beta)
+    description: >
+        Edit your Contao website by talking to Claude: in Claude Code, in the desktop app, on the web and on your
+        phone. The extension adds an MCP server to your own Contao installation. It is free and open source and
+        needs no intermediary service.
+
+        Claude can create and edit pages, articles, content elements, forms, news and events, and manage images
+        and PDF files. New content is always hidden. Before existing content is changed or anything is published,
+        you get a preview to approve in Claude.
+
+        Only administrators with two-factor authentication can connect. Users, members, templates and system
+        settings are out of reach.
+
+        Beta: so far the extension runs on a single website. Please try it on a copy first and make regular
+        backups. It requires Contao 5.7 and PHP 8.3 or later. The user interface is available in English and
+        German; the manual and the tool messages are in German for now. This project is not affiliated with
+        Contao or Anthropic.
+    keywords:
+        - MCP
+        - Claude
+        - AI
+        - assistant
+        - content editing
+    support:
+        issues: https://github.com/AndiMb/contao-claude-mcp-bundle/issues
+        docs: https://github.com/AndiMb/contao-claude-mcp-bundle/blob/main/docs/ANLEITUNG.md

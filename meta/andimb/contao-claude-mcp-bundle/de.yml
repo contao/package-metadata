@@ -1,0 +1,26 @@
+de:
+    title: Claude-Zugang für Contao (Beta)
+    description: >
+        Bearbeite deine Contao-Website im Gespräch mit Claude: in Claude Code, in der Desktop-App, im Web und auf
+        dem Handy. Die Erweiterung stellt dafür einen eigenen MCP-Server in deiner Contao-Installation bereit.
+        Sie ist kostenlos und quelloffen und kommt ohne zusätzlichen Dienst aus.
+
+        Claude kann Seiten, Artikel, Inhaltselemente, Formulare, Nachrichten und Termine anlegen und ändern sowie
+        Bilder und PDF verwalten. Neues ist immer unsichtbar. Vor jeder Änderung an Bestehendem und vor jeder
+        Veröffentlichung gibt es eine Vorschau, die du in Claude freigibst.
+
+        Verbinden können sich nur Administratoren mit Zwei-Faktor-Anmeldung. Benutzer, Mitglieder, Templates und
+        Systemeinstellungen sind nicht erreichbar.
+
+        Beta: Die Erweiterung läuft bisher auf einer einzigen Website. Bitte zuerst auf einer Kopie ausprobieren und
+        regelmäßig sichern. Voraussetzung ist Contao 5.7 mit PHP ab 8.3. Das Projekt gehört weder zu Contao noch
+        zum Hersteller von Claude.
+    keywords:
+        - MCP
+        - Claude
+        - KI
+        - Assistent
+        - Inhalte bearbeiten
+    support:
+        issues: https://github.com/AndiMb/contao-claude-mcp-bundle/issues
+        docs: https://github.com/AndiMb/contao-claude-mcp-bundle/blob/main/docs/ANLEITUNG.md
