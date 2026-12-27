@@ -1,0 +1,15 @@
+en:
+    title: Contao Newsletter Elements
+    description: >
+        Builds Contao newsletters from content elements instead of a single text field: text, image, text with image, button, divider and news. Includes a mail preview, web view, generated plain text version and scheduled sending (beta). Recipients, subscribing and unsubscribing stay in the Contao newsletter.
+    keywords:
+      - contao
+      - newsletter
+      - email
+      - content elements
+      - sending
+      - cron job
+    support:
+        issues: https://github.com/vhug-technologies/contao-newsletter-elements/issues
+        docs: https://www.vhug.tech/en/contao-extensions/newsletter-elements.html
+    homepage: https://www.vhug.tech
