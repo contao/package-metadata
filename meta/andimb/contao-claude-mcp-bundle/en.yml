@@ -16,8 +16,8 @@ en:
 
         Beta: so far the extension runs on a single website. Please try it on a copy first and make regular
         backups. It requires Contao 5.3 or 5.7 and PHP 8.2 or later. The user interface is available in English and
-        German; the manual and the tool messages are in German for now. This project is not affiliated with
-        Contao or Anthropic.
+        German; the manual and the tool messages are in German for now. This project is affiliated with
+        neither Contao nor the maker of Claude.
     keywords:
         - MCP
         - Claude
