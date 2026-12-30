@@ -1,0 +1,12 @@
+de:
+    title: WhatsApp für das Notification Center
+    description: >
+        Ein Gateway für das Notification Center, das Benachrichtigungen als WhatsApp-Nachrichten sendet: Ein ausgefülltes Formular, ein neues Mitglied oder eine Bestellung erreicht Sie oder Ihre Kunden auf WhatsApp.
+
+        Die Nachrichten gehen über die WhatsApp Business API hinaus, entweder direkt an Meta mit Ihrer eigenen App oder über eine mit ArabyBot verbundene Nummer. Sie verwenden eine von Meta freigegebene Vorlage, deren Variablen die Felder des Formulars füllen. Grenzen pro Nummer und pro Stunde verhindern, dass ein öffentliches Formular hohe Kosten verursacht.
+    keywords:
+        - whatsapp
+        - gateway
+        - Benachrichtigungen
+        - Nachrichten
+        - Formulare

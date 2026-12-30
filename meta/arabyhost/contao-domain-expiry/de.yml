@@ -1,0 +1,12 @@
+de:
+    title: Domain-Ablauf
+    description: >
+        Zeigt, wann die Domains und SSL-Zertifikate Ihrer Websites ablaufen, und sendet rechtzeitig vorher eine E-Mail.
+
+        Die Domains Ihrer Startpunkte werden von selbst eingetragen, weitere Adressen können Sie hinzufügen. Domains werden bei ihrer Registry gelesen, Zertifikate bei der Website selbst. Eine Anmeldung oder ein Schlüssel ist nicht nötig.
+    keywords:
+        - Domain
+        - Ablauf
+        - Zertifikat
+        - ssl
+        - Überwachung

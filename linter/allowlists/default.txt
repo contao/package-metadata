@@ -24,6 +24,7 @@ API
 App
 app
 Apple
+ArabyBot
 Area
 Areas
 Asset
@@ -583,6 +584,7 @@ sql
 srhinow
 SSH
 ssh
+SSL
 SSO
 Stanca
 Stardate
