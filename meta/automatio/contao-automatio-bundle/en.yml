@@ -1,0 +1,22 @@
+en:
+    title: Automatio for Contao
+    description: >
+        Research in the Contao back end. The module "Research" sends a question to the Automatio agent. The agent
+        searches the web, opens pages and answers with its sources.
+
+        You can also write an article about a topic and save it as unpublished news with one click, check which
+        statements of a text public sources confirm or contradict, or read the text of one public page.
+
+        The extension needs an API key of an Automatio account. Each use spends credits of that account; a new
+        account starts with 1,000 free credits, without a card. What you type in the module is sent to automatio.ai,
+        nothing else from your site. An AI writes the answers, so check the sources before you publish.
+
+        Drafts need the news extension. The module is available in English and German.
+    keywords:
+        - AI
+        - research
+        - news
+        - assistant
+    support:
+        issues: https://github.com/automatio-co/contao-automatio-bundle/issues
+        docs: https://github.com/automatio-co/contao-automatio-bundle#readme
