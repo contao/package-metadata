@@ -1,0 +1,18 @@
+en:
+    title: Accessibility statement (BFSG)
+    description: >
+        A content element for the accessibility statement that businesses in Germany and Austria need if they conclude contracts with consumers on their website, for example in a shop or through bookings. You fill in the details in the back end and link the page in the footer.
+
+        It includes texts for Germany (BFSG) and Austria (BaFG), the national laws implementing the European Accessibility Act, in German and English. If a mandatory detail is missing, the website shows nothing and the back end displays a note.
+
+        The extension does not check your website and is not intended for public authorities, which need different content. It loads nothing from third-party servers.
+    keywords:
+        - accessibility
+        - accessibility statement
+        - European Accessibility Act
+        - BFSG
+        - BaFG
+        - WCAG
+    support:
+        issues: https://github.com/bfsgradar/contao-barrierefreiheitserklaerung/issues
+        docs: https://github.com/bfsgradar/contao-barrierefreiheitserklaerung#readme

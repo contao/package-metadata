@@ -1,0 +1,18 @@
+de:
+    title: Barrierefreiheitserklärung (BFSG)
+    description: >
+        Ein Inhaltselement für die Barrierefreiheitserklärung, die Unternehmen nach § 14 BFSG brauchen, wenn sie über ihre Website Verträge mit Verbrauchern schließen, zum Beispiel über einen Shop, Buchungen oder Kurse. Du füllst die Angaben im Backend aus und verlinkst die Seite im Footer.
+
+        Enthalten sind Texte für Deutschland (BFSG) und Österreich (BaFG), jeweils auf Deutsch und Englisch. Fehlt eine vorgeschriebene Angabe, zeigt die Website nichts, und im Backend steht ein Hinweis. Sind bekannte Barrieren eingetragen, erscheint nie „vollständig vereinbar“.
+
+        Die Erweiterung prüft deine Website nicht und ist nicht für Behörden gedacht, für sie gelten andere Vorgaben. Sie lädt nichts von fremden Servern.
+    keywords:
+        - Barrierefreiheit
+        - Barrierefreiheitserklärung
+        - barrierefrei
+        - BFSG
+        - BaFG
+        - WCAG
+    support:
+        issues: https://github.com/bfsgradar/contao-barrierefreiheitserklaerung/issues
+        docs: https://github.com/bfsgradar/contao-barrierefreiheitserklaerung#readme

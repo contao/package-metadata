@@ -85,6 +85,7 @@ Bannervorlage
 barrierearm
 Barrierearm
 Barrierefreiheits
+Barrierefreiheitserklärung
 Barrierefreiheitsfehler
 base
 Basisbibliotheken
