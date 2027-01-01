@@ -1,0 +1,12 @@
+en:
+    title: Domain expiry
+    description: >
+        Shows when the domains and SSL certificates of your websites expire, and sends an email before they do.
+
+        The domains of your website roots are added by themselves, and you can add any other address. Domains are read from their own registries, certificates from the websites. There is nothing to register for and no key to enter.
+    keywords:
+        - domain
+        - expiry
+        - certificate
+        - ssl
+        - monitoring

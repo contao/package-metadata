@@ -878,6 +878,7 @@ Rechtstexte
 Regex
 Registerkarte
 Registration
+Registry
 Regular
 Rehabilitationsgesetz
 Reichweitenmessung

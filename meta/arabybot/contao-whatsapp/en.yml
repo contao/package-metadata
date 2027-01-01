@@ -1,0 +1,12 @@
+en:
+    title: WhatsApp for the Notification Center
+    description: >
+        A gateway for the Notification Center that sends its notifications as WhatsApp messages: a form that was filled in, a new member or an order reaches you or your customer on WhatsApp.
+
+        Messages leave through the WhatsApp Business API, either straight to Meta with your own app or through a number connected to ArabyBot. They use a template that Meta has approved, and the fields of the form fill its variables. Limits for each number and each hour stop a public form from running up costs.
+    keywords:
+        - whatsapp
+        - gateway
+        - notification
+        - messages
+        - forms
