@@ -1,0 +1,21 @@
+de:
+    title: BirchSeek
+    description: >
+        Empfängt Artikel von BirchSeek und speichert sie als Nachrichten. BirchSeek schreibt SEO-Artikel und prüft
+        jede Aussage über Fakten anhand der zitierten Seite. Die Lieferung von Artikeln erfordert einen
+        kostenpflichtigen BirchSeek-Tarif.
+
+        Titel, Teaser, Bilder und Meta-Beschreibung kommen in die Felder der Nachricht. Der Text wird zu
+        Inhaltselementen. Die Seite der Nachricht erhält die strukturierten Daten des Artikels.
+
+        Jedes Nachrichtenarchiv hat eigene Einstellungen. Neue Artikel bleiben unveröffentlicht, bis Sie sie
+        veröffentlichen. Eine Aktualisierung behält den Status, den Autor und den Alias.
+    keywords:
+        - BirchSeek
+        - SEO
+        - Nachrichten
+        - strukturierte Daten
+        - Webhook
+    support:
+        issues: https://github.com/birchseek/contao/issues
+        docs: https://github.com/birchseek/contao#readme
