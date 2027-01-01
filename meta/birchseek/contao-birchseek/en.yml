@@ -1,0 +1,20 @@
+en:
+    title: BirchSeek
+    description: >
+        Receives articles from BirchSeek and saves them as news. BirchSeek writes SEO articles and checks each
+        factual claim against the page it cites. Article delivery needs a paid BirchSeek plan.
+
+        The title, the teaser, the images and the meta description go into the fields of the news. The text becomes
+        content elements. The page of the news gets the structured data of the article.
+
+        Each news archive has its own settings. New articles are not published until you publish them. An update of
+        an article keeps the state, the author and the alias.
+    keywords:
+        - BirchSeek
+        - SEO
+        - news
+        - structured data
+        - webhook
+    support:
+        issues: https://github.com/birchseek/contao/issues
+        docs: https://github.com/birchseek/contao#readme
