@@ -1,0 +1,24 @@
+de:
+    title: Automatio für Contao
+    description: >
+        Recherche im Contao-Backend. Das Modul „Recherche“ schickt eine Frage an den Agenten von Automatio. Er
+        durchsucht das Web, öffnet Seiten und antwortet mit seinen Quellen.
+
+        Außerdem können Sie einen Artikel zu einem Thema schreiben lassen und mit einem Klick als unveröffentlichte
+        Nachricht speichern, prüfen lassen, welche Aussagen eines Textes öffentliche Quellen bestätigen oder
+        widerlegen, oder den Text einer öffentlichen Seite lesen.
+
+        Die Erweiterung braucht einen API-Schlüssel eines Automatio-Kontos. Jede Nutzung verbraucht Guthaben dieses
+        Kontos; ein neues Konto beginnt mit 1.000 kostenlosen Credits, ohne Karte. Was Sie im Modul eingeben, geht
+        an automatio.ai, sonst nichts von Ihrer Website. Die Antworten schreibt eine KI, prüfen Sie deshalb die
+        Quellen, bevor Sie etwas veröffentlichen.
+
+        Für Entwürfe wird die Nachrichten-Erweiterung benötigt. Das Modul gibt es auf Englisch und Deutsch.
+    keywords:
+        - KI
+        - Recherche
+        - Nachrichten
+        - Assistent
+    support:
+        issues: https://github.com/automatio-co/contao-automatio-bundle/issues
+        docs: https://github.com/automatio-co/contao-automatio-bundle#readme
